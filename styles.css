@@ -56,14 +56,13 @@ body, html {
   gap: 2rem;
   overflow-x: auto;
   padding-bottom: 2rem;
-  /* Native smooth snapping carousel */
+  padding-right: 5%; 
   scroll-snap-type: x mandatory;
-  scrollbar-width: none; /* Firefox */
-  scroll-behavior: smooth; /* Required for JS smooth scroll */
+  scrollbar-width: none;
 }
 
 .showcase-track::-webkit-scrollbar {
-  display: none; /* Chrome/Safari */
+  display: none;
 }
 
 .showcase-card {
@@ -89,4 +88,5 @@ body, html {
 @media (max-width: 768px) {
   .showcase-card { flex: 0 0 280px; height: 380px; }
   .showcase-header { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+  .showcase-track::after { min-width: calc(100% - 280px); }
 }
