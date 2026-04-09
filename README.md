@@ -1,11 +1,11 @@
 # Fractional Design Partner — Interactive Showcase
 
 ## About the Project
-This project is a premium, horizontally scrolling portfolio layout designed specifically for design agencies, fractional partners, or high-level freelancers. It presents a series of project cards in a clean, high-contrast environment. The layout focuses on a seamless user experience, allowing visitors to browse through case studies using either native touch/trackpad scrolling or custom UI navigation buttons, stopping exactly at the boundaries without awkward empty spaces.
+This project is horizontally scrolling portfolio layout. It presents a series of project cards in a clean, high-contrast environment. The layout focuses on a seamless user experience, allowing visitors to browse through case studies using either native touch/trackpad scrolling or custom UI navigation buttons, stopping exactly at the boundaries without awkward empty spaces.
 
 ## Technical Realization
 
-The layout is built entirely with vanilla web technologies, prioritizing high performance and zero dependencies (no external libraries like Swiper.js or jQuery).
+The layout is built entirely with vanilla web technologies, prioritizing performance and zero dependencies (no external libraries like Swiper.js or jQuery).
 
 * **Architecture:** The codebase is split strictly into `index.html` (structure), `styles.css` (presentation), and `script.js` (logic) for clean maintainability.
 * **Layout & Physics:** The core carousel relies on modern CSS Flexbox combined with `scroll-snap-type: x mandatory`. This delegates the scrolling physics and snapping behavior directly to the browser, ensuring a perfectly smooth, native feel across all devices.
